@@ -1,0 +1,1 @@
+University project on creating a specialised spacecraft model to catch floating debris. Part of the project involved creating a suitable dynamical system, while the remainder focused on optimising fuel efficiency.
